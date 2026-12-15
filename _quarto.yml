@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - files/
 
 website:
   title: "Yechale Getu Endalew"
@@ -15,16 +17,6 @@ website:
         text: Teaching
       - href: cv.qmd
         text: CV
-    right:
-      - icon: envelope
-        href: "mailto:yechaleget@gmail.com"
-        aria-label: Email
-      - icon: linkedin
-        href: "https://www.linkedin.com/in/yechale-getu-endalew-6842b4142/"
-        aria-label: LinkedIn
-      - icon: mortarboard
-        href: "https://scholar.google.com/citations?view_op=search_authors&mauthors=Yechale+Getu+Endalew"
-        aria-label: Google Scholar
   page-footer:
     left: "© 2026 Yechale Getu Endalew"
     right: "Built with [Quarto](https://quarto.org)"
