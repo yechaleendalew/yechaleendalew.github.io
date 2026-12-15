@@ -1,0 +1,16 @@
+---
+title: "Teaching"
+---
+
+## University of Copenhagen
+
+<ul class="timeline">
+<li><span class="when">2024</span>**Teaching assistant**, Agricultural and Food Policy</li>
+<li><span class="when">2022</span>**Teaching assistant**, Microeconomic and Econometric Production Analysis</li>
+</ul>
+
+## Debre Markos University, Ethiopia
+
+<ul class="timeline">
+<li><span class="when">2015–2019</span>**Lecturer in Economics**</li>
+</ul>

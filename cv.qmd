@@ -1,0 +1,15 @@
+---
+title: "CV"
+---
+
+[Download my CV (PDF)](files/CV_Yechale_Getu_Endalew.pdf){.btn .btn-primary .btn-cv}
+
+## Conference and workshop presentations
+
+<ul class="timeline">
+<li><span class="when">2025</span>EAAE Congress, Bonn (poster)</li>
+<li><span class="when">2024</span>SEFASI workshop, Dakar</li>
+<li><span class="when">2024</span>Agricultural Economics Society Annual Conference, Edinburgh</li>
+<li><span class="when">2024</span>SEFASI workshop, London</li>
+<li><span class="when">2023</span>ISESSAH, Helsinki</li>
+</ul>

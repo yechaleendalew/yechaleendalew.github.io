@@ -1,0 +1,50 @@
+---
+title: "Yechale Getu Endalew"
+subtitle: "PhD in Applied Microeconomics· University of Copenhagen"
+pagetitle: "Yechale Getu Endalew"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  links:
+    - icon: envelope
+      text: Email
+      href: "mailto:yechaleget@gmail.com"
+    - icon: linkedin
+      text: LinkedIn
+      href: "https://www.linkedin.com/in/yechale-getu-endalew-6842b4142/"
+    - icon: mortarboard
+      text: Scholar
+      href: "https://scholar.google.com/citations?view_op=search_authors&mauthors=Yechale+Getu+Endalew"
+    - icon: file-earmark-pdf
+      text: CV
+      href: files/CV_Yechale_Getu_Endalew.pdf
+---
+
+I am an applied economist. I study how public policy shapes the decisions of producers and the experts who advise them, especially when private choices impose costs on others.
+
+My doctoral research is on the economics of antimicrobial resistance in livestock production. I evaluate regulation, public disclosure and other policy instruments, and I compare their costs. My work combines large administrative data sets, quasi-experimental methods and model-based policy simulation.
+
+Before my PhD, I worked on agricultural productivity, cooperatives and climate-smart agriculture in Ethiopia.
+
+:::: {.grid}
+::: {.g-col-12 .g-col-md-6}
+::: {.info-box}
+### Interests
+- Agricultural and environmental economics
+- Economics of antimicrobial resistance
+- Policy evaluation
+- Applied econometrics
+:::
+:::
+::: {.g-col-12 .g-col-md-6}
+::: {.info-box}
+### Education
+- **PhD in Applied Microeconomics**, 2026\
+  University of Copenhagen
+- **Visiting scholar**, 2024–2025\
+  Iowa State University
+:::
+:::
+::::

@@ -1,0 +1,107 @@
+---
+title: "Research"
+---
+
+## Working papers
+
+::: {.paper}
+[Under review · *American Journal of Agricultural Economics*]{.status}
+
+[Demand or supply? Sources of variation in antibiotic use in veterinary service markets: Evidence from matched farm–veterinarian data]{.paper-title}
+
+[with Jørgen Dejgård Jensen, D. Hennessy and Dagim Belay]{.paper-authors}
+:::
+
+::: {.paper}
+[Under review · *European Review of Agricultural Economics*]{.status}
+
+[Not all antibiotics are equal: Quasi-experimental evidence on farm responses to targeted antibiotic restrictions from Denmark]{.paper-title}
+
+[with Dagim Belay and Jørgen Dejgård Jensen]{.paper-authors}
+:::
+
+::: {.paper}
+[Working paper]{.status}
+
+[Targeted disclosure and regulatory leakage: Evidence from the Danish veterinary industry]{.paper-title}
+
+[with Dagim Belay, Jørgen Dejgård Jensen and D. Hennessy]{.paper-authors}
+:::
+
+::: {.paper}
+[Working paper]{.status}
+
+[Cost-effectiveness of farm-level antimicrobial stewardship interventions: The case of the Danish livestock sector]{.paper-title}
+
+[with Jørgen Dejgård Jensen and Dagim Belay]{.paper-authors}
+:::
+
+## Publications
+
+::: {.paper}
+[2025]{.status .published}
+
+[The role of cooperatives in promoting climate-smart agriculture: Panel evidence from Ethiopia]{.paper-title}
+
+[with G. A. Kahsay]{.paper-authors} · [*Agricultural Economics*, 56(4), 637–665]{.paper-venue}
+
+[DOI](https://doi.org/10.1111/agec.70011){.paper-btn}
+:::
+
+::: {.paper}
+[2025]{.status .published}
+
+[One Health criteria to support decision-making on antimicrobial resistance interventions]{.paper-title}
+
+[with K. Aluzaite and others]{.paper-authors} · [*Revue Scientifique et Technique*, 44, 3676]{.paper-venue}
+
+[DOI](https://doi.org/10.20506/rst.44.3676){.paper-btn}
+:::
+
+## Work in progress
+
+::: {.paper}
+[In progress]{.status .wip}
+
+[War, well-being, and the hidden psychological burden: Longitudinal evidence from the Tigray conflict]{.paper-title}
+
+[with A. A. Dilnessa and T. D. Kasegn]{.paper-authors}
+:::
+
+## Doctoral thesis
+
+::: {.paper}
+[2026]{.status .published}
+
+[Essays on Economics of Antimicrobial Stewardship: Farmers, Veterinarians, and Antibiotic use]{.paper-title}
+
+[PhD thesis, Department of Food and Resource Economics, University of Copenhagen]{.paper-venue}
+:::
+
+## Policy reports
+
+::: {.paper}
+[Forthcoming]{.status}
+
+[How high should the optimal antibiotic tax be in animal agriculture? Empirical insights from Denmark]{.paper-title}
+
+[with Dagim Belay]{.paper-authors} · [Commissioned by the Danish Veterinary and Food Administration]{.paper-venue}
+:::
+
+::: {.paper}
+[2025]{.status .published}
+
+[The Status of Youth in Agrifood Systems]{.paper-title}
+
+[Contributor]{.paper-authors} · [Food and Agriculture Organization of the United Nations]{.paper-venue}
+
+[Report](https://openknowledge.fao.org/3/cd5619en/online/cd5619en.html){.paper-btn}
+:::
+
+::: {.paper}
+[2017]{.status .published}
+
+[The impact of the Agricultural Growth Program on Ethiopian agricultural productivity]{.paper-title}
+
+[with A. Bayaru]{.paper-authors}
+:::
